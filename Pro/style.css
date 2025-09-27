@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: sans-serif;
+}
+
+header {
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ 
+}
+
+.h3 {
+    padding-left: 20px;
+}
+
+ul,
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+   background: url(./vivid-blurred-colorful-background.jpg);
+background-size: cover;
+}
+
+
+.first {
+    position: absolute;
+    /* background-color: aquamarine; */
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    flex-direction: column;
+    
+}
+.text{
+    height: 500px;
+    width: 50%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+}
+   .A{
+   
+    padding: 20px 10px;
+    margin: 30px;
+    text-decoration: none;
+    background: white;
+    border-radius: 20px;
+box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+   }
+
+   .A:hover{
+    transition: 0.5s ease;
+background-color: blueviolet;
+color: white;
+   }
+
+.second {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: bisque; */
+
+}
+
+
+.circle {
+    position: absolute;
+    height: 50%;
+    width: 50%;
+    /* background-size: cover; */
+    object-fit: contain;  
+    border-radius: 50%;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.3);
+ background: url(https://images.pexels.com/photos/20084684/pexels-photo-20084684.jpeg);
+ background-position: center;
+ background-repeat: no-repeat;
+ background-size: contain;
+ 
+} 
+
+/* .login-btn{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    height: 100px;
+    width: 100%;
+   flex-direction: row;
+    background-color: blue;
+}
+.login{
+
+background-color: aqua;
+  
+} */
